@@ -24,6 +24,9 @@ export const etapas = {
  * junio. Por indicación de Cori el sitio no muestra los precios, solo que hay
  * tarifas exclusivas. Direcciones de las fichas de IHG.
  */
+// Conferencias magnas (lista del cliente, 14-dic-2026). Sin día ni horario todavía.
+export const conferenciasMagnas = ['Stellantis', 'General Motors', 'Magna', 'Scania'];
+
 export const hoteles = {
   fechas: 'Del 8 al 10 de junio de 2027',
   nota: 'Tarifas sujetas a disponibilidad. Para conocerlas y reservar, contacte al hotel:',

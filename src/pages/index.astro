@@ -12,7 +12,7 @@ import Seccion from '../components/Seccion.astro';
 import Pendiente from '../components/Pendiente.astro';
 import Icono from '../components/Icono.astro';
 import settings from '../content/settings';
-import { preguntas, etapas, hoteles } from '../content/evento';
+import { preguntas, etapas, hoteles, conferenciasMagnas } from '../content/evento';
 import { ruta } from '../lib/rutas';
 
 import imgHero from '../assets/ia/08-hero-autos.png';
@@ -339,6 +339,12 @@ const cuentaGratis = [
           ))
         }
         </ol>
+      </div>
+      <div class="magnas" data-escalonar>
+        <h3 class="magnas__titulo">Conferencias Magnas</h3>
+        <ul class="magnas__lista">
+          {conferenciasMagnas.map((m) => <li class="panel chaflan magnas__item">{m}</li>)}
+        </ul>
       </div>
     </div>
   </section>
@@ -1611,6 +1617,30 @@ const cuentaGratis = [
     }
     .que-es__foto .faceta--izq {
       display: block;
+    }
+  }
+
+  /* ================= Agenda: conferencias magnas ================= */
+  .magnas {
+    margin-top: var(--spacing-2xl);
+  }
+  .magnas__lista {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-md);
+  }
+  .magnas__item {
+    padding: 24px 20px;
+    font-weight: 600;
+    font-size: 1.125rem;
+    line-height: 1.2;
+    border-left: 3px solid var(--color-signal-cyan);
+  }
+  @media (min-width: 1024px) {
+    .magnas__lista {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
     }
   }
 
